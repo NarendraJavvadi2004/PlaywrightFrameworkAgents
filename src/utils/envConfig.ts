@@ -2,7 +2,7 @@ import 'dotenv/config';
 
 const configuredBaseUrl = process.env.BASE_URL?.trim();
 const baseUrl =
-  configuredBaseUrl && !configuredBaseUrl.includes('saucedemo')
+  configuredBaseUrl && !configuredBaseUrl.toLowerCase().includes('saucedemo')
     ? configuredBaseUrl
     : 'https://demowebshop.tricentis.com';
 
