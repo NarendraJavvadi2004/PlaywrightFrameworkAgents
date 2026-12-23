@@ -1,0 +1,16 @@
+{
+  "category": "Books",
+  "categorySlug": "books",
+  "searchTerms": {
+    "exact": "Computing and Internet",
+    "partial": "comput",
+    "unknown": "zzzz-no-such-product",
+    "specialCharacters": "!@#$%"
+  },
+  "product": {
+    "name": "Computing and Internet",
+    "slug": "computing-and-internet",
+    "validQuantity": 2,
+    "minimumQuantity": 1
+  }
+}

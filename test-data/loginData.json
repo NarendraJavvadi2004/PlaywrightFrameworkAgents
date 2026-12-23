@@ -1,0 +1,9 @@
+{
+  "invalidPassword": "IncorrectPassword!1",
+  "invalidEmail": "invalid@example.com",
+  "invalidCredentialsMessage": "Login was unsuccessful. Please correct the errors and try again.",
+  "validUser": {
+    "emailEnv": "TEST_EMAIL",
+    "passwordEnv": "TEST_PASSWORD"
+  }
+}

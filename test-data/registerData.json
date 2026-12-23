@@ -1,0 +1,14 @@
+{
+  "valid": {
+    "gender": "Male",
+    "firstName": "QA",
+    "lastName": "Automation",
+    "password": "Test1234!",
+    "confirmPassword": "Test1234!"
+  },
+  "invalidEmail": "not-an-email",
+  "passwordMismatch": {
+    "password": "Test1234!",
+    "confirmPassword": "Test5678!"
+  }
+}

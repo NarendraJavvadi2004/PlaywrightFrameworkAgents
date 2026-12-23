@@ -1,0 +1,16 @@
+{
+  "quantity": {
+    "valid": 2,
+    "minimum": 1,
+    "invalidZero": 0,
+    "invalidNegative": -1
+  },
+  "coupon": {
+    "invalid": "INVALID-COUPON",
+    "empty": ""
+  },
+  "giftCard": {
+    "invalid": "INVALID-GIFT-CARD",
+    "empty": ""
+  }
+}

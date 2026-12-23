@@ -42,8 +42,9 @@ export default defineConfig({
     // Common browser settings
     use: {
 
-        baseURL: process.env.BASE_URL
-            ?? 'https://www.saucedemo.com/',
+        baseURL: process.env.BASE_URL?.includes('saucedemo')
+            ? 'https://demowebshop.tricentis.com'
+            : (process.env.BASE_URL ?? 'https://demowebshop.tricentis.com'),
 
         headless: true,
 

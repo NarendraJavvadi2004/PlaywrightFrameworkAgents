@@ -1,0 +1,24 @@
+{
+  "guestAddress": {
+    "firstName": "QA",
+    "lastName": "Automation",
+    "email": "qa.checkout@example.com",
+    "company": "",
+    "country": "United States",
+    "state": "Alabama",
+    "city": "Test City",
+    "address1": "123 Test Street",
+    "address2": "",
+    "postalCode": "10001",
+    "phone": "5551234567",
+    "fax": ""
+  },
+  "invalidAddress": {
+    "email": "invalid-email",
+    "postalCode": "",
+    "phone": ""
+  },
+  "payment": {
+    "method": "Check / Money Order"
+  }
+}
